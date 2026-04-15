@@ -10,11 +10,23 @@
     <header class="navbar">
       <div class="logo">Cal.com</div>
       <nav>
-        <a href="#">Solutions <span>⌄</span></a>
+        <a href="#"
+          >Solutions
+          <svg class="chevron" viewBox="0 0 24 24">
+            <path d="M6 9l6 6 6-6" /></svg
+        ></a>
         <a href="#">Enterprise</a>
         <a href="#">Cal.ai</a>
-        <a href="#">Developer <span>⌄</span></a>
-        <a href="#">Resources <span>⌄</span></a>
+        <a href="#"
+          >Developer
+          <svg class="chevron" viewBox="0 0 24 24">
+            <path d="M6 9l6 6 6-6" /></svg
+        ></a>
+        <a href="#"
+          >Resources
+          <svg class="chevron" viewBox="0 0 24 24">
+            <path d="M6 9l6 6 6-6" /></svg
+        ></a>
         <a href="#">Pricing</a>
       </nav>
       <div class="nav-buttons">
@@ -23,84 +35,111 @@
       </div>
     </header>
 
-    <main>
-      <section class="hero-container">
-        <div class="hero-content">
-          <span class="version-badge">Cal.com launches v6.3 ></span>
-          <h1>The better way to schedule your meetings</h1>
-          <p>
-            A fully customizable scheduling software for individuals, businesses
-            taking calls and developers building scheduling platforms where
-            users meet users.
-          </p>
+    <main class="page-wrapper">
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-text-area">
+            <span class="version-badge">Cal.com launches v6.4 ></span>
+            <h1>The better way to schedule your meetings</h1>
+            <p class="hero-description">
+              A fully customizable scheduling software for individuals,
+              businesses taking calls and developers building scheduling
+              platforms where users meet users.
+            </p>
 
-          <div class="cta-area">
-            <button class="btn-google">Sign up with Google</button>
-            <button class="btn-email">Sign up with email ></button>
-            <p class="small-text">No credit card required</p>
+            <div class="cta-group">
+              <button class="btn-google">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"
+                  alt="G"
+                />
+                Sign up with Google
+              </button>
+              <button class="btn-email">Sign up with email ></button>
+              <p class="subtext">No credit card required</p>
+            </div>
+          </div>
+
+          <div class="hero-card-area">
+            <div class="scheduling-card">
+              <div class="card-left">
+                <div class="instructor-profile">
+                  <div class="avatar">
+                    <img
+                      src="https://i.pravatar.cc/150?u=michael"
+                      alt="Michael"
+                    />
+                  </div>
+                  <div class="instructor-info">
+                    <p class="instructor-name">Michael Oliver</p>
+                    <h3>Legal Consultation</h3>
+                  </div>
+                </div>
+                <p class="card-description">
+                  Discuss your legal matters with our experienced attorneys in a
+                  private consultation.
+                </p>
+
+                <div class="time-slots">
+                  <span>15m</span><span class="active">30m</span><span>45m</span
+                  ><span>1h</span>
+                </div>
+
+                <div class="meta-info">
+                  <p>🎥 Zoom</p>
+                  <p>
+                    🌎 Europe/London
+                    <svg class="chevron" viewBox="0 0 24 24">
+                      <path d="M6 9l6 6 6-6" />
+                    </svg>
+                  </p>
+                </div>
+              </div>
+
+              <div class="card-right">
+                <div class="calendar-header"><strong>May 2025</strong></div>
+                <div class="calendar-days">
+                  <span>SUN</span><span>MON</span><span>TUE</span
+                  ><span>WED</span><span>THU</span><span>FRI</span
+                  ><span>SAT</span>
+                </div>
+                <div class="calendar-grid">
+                  <span></span><span></span><span></span><span></span>
+                  <span>1</span><span>2</span><span>3</span> <span>4</span
+                  ><span>5</span><span class="avail">6</span
+                  ><span class="avail">7</span><span>8</span
+                  ><span class="selected">9</span><span>10</span> <span>11</span
+                  ><span>12</span><span>13</span><span>14</span
+                  ><span class="avail">15</span><span>16</span><span>17</span>
+                  <span>18</span><span>19</span><span class="avail">20</span
+                  ><span class="avail">21</span><span class="avail">22</span
+                  ><span>23</span><span>24</span> <span>25</span><span>26</span
+                  ><span class="avail">27</span><span class="avail">28</span
+                  ><span class="avail">29</span><span class="avail">30</span
+                  ><span>31</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="scheduling-card">
-          <div class="card-left">
-            <div class="instructor-profile">
-              <div class="avatar">ET</div>
-              <p class="instructor-name">Ethan Taylor</p>
+        <div class="container">
+          <footer class="trust-bar">
+            <div class="trust-item">
+              <span class="stars">★★★★★</span>
+              <span class="brand-text">Trustpilot</span>
             </div>
-            <h3>Academic Counseling</h3>
-            <p class="description">
-              Virtual counseling session for university students to discuss
-              academic progress and well-being.
-            </p>
-
-            <div class="time-slots">
-              <span>15m</span><span>30m</span><span class="active">45m</span
-              ><span>1h</span>
+            <div class="trust-item">
+              <span class="stars yellow">★★★★★</span>
+              <div class="badge-icon p-bg">P</div>
             </div>
-
-            <div class="meta-info">
-              <p>🎥 Google Meet</p>
-              <p>🌎 America/California <span>⌄</span></p>
+            <div class="trust-item">
+              <span class="stars red">★★★★★</span>
+              <div class="badge-icon g-bg">G</div>
             </div>
-          </div>
-
-          <div class="card-right">
-            <div class="calendar-header"><strong>May 2025</strong></div>
-            <div class="calendar-days">
-              <span>SUN</span><span>MON</span><span>TUE</span><span>WED</span
-              ><span>THL</span>
-            </div>
-            <div class="calendar-grid">
-              <span></span><span></span><span></span>
-
-              <span>1</span><span>2</span> <span>5</span
-              ><span class="avail">6</span><span class="avail">7</span
-              ><span class="selected">8</span><span class="avail">9</span>
-              <span>12</span><span>13</span><span>14</span><span>15</span
-              ><span>16</span> <span>19</span><span class="avail">20</span
-              ><span class="avail">21</span><span class="avail">22</span
-              ><span>23</span> <span>26</span><span class="avail">27</span
-              ><span class="avail">28</span><span class="avail">29</span
-              ><span class="avail">30</span>
-            </div>
-          </div>
+          </footer>
         </div>
       </section>
     </main>
-
-    <footer class="trust-footer">
-      <div class="trust-item">
-        <span class="stars">★★★★★</span>
-        <span class="brand-text">Trustpilot</span>
-      </div>
-      <div class="trust-item">
-        <span class="stars yellow">★★★★★</span>
-        <div class="badge-icon p-bg">P</div>
-      </div>
-      <div class="trust-item">
-        <span class="stars red">★★★★★</span>
-        <div class="badge-icon g-bg">G</div>
-      </div>
-    </footer>
   </body>
 </html>
